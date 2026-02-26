@@ -14,13 +14,13 @@ interface Itemlist {
 export function RateListCard({title, description, imageURL, list, bgBody, bgTitle, }:{title:string, description:string, imageURL:string, list:any[], bgBody:string, bgTitle:string }) {
 
     let totalItem = list.length;
-    let bodyClass = "relative mt-2 min-h-86 md:h-100 min-w-64 rounded-lg ";
+    let bodyClass = "relative mt-2 min-h-86 md:h-100 md:w-auto w-76  rounded-lg ";
     let titleClass = bgTitle;
 
     return <div className={bodyClass}>
     <CardHeader bgColor={bgBody} titleClass={titleClass} title={title} description={description} imageURL={imageURL}   />
 
-    <div className="min-h-[38%]">
+    <div className="min-h-[38%] ">
         {
            list.length > 0 ? list.map((item:Itemlist, index) => {
 
@@ -50,7 +50,7 @@ function ProductItem({ imageURL,itemName, mrp, discountPrice, quantity, unit}: a
         height={100}
         src={imageURL}
         alt={"items"}
-        className="object-contain shrink-0 aspect-square md:w-10 w-7"
+        className="object-contain shrink-0 aspect-square md:w-10 w-6 "
       />
         <div className="flex flex-col gap-1 text-xs text-black">
           <div className="font-semibold whitespace-nowrap overflow-hidden overflow-ellipsis w-25  text-md lowercase">{itemName}</div>
@@ -157,7 +157,7 @@ interface CardHeaderProp {
 }
 
 function CardHeader({titleClass, title, description,  imageURL , bgColor}:CardHeaderProp) {
-let bodyClass = "flex text-black relative px-6 pt-6 h-[35%] w-full overflow-hidden rounded-t justify-center gap-2  " + titleClass + " "+ bgColor;
+let bodyClass = "flex text-black relative px-4 pt-6 h-[35%] w-full overflow-hidden rounded-t justify-center gap-2  " + titleClass + " "+ bgColor;
      return <div className={bodyClass}>
       <div className="relative justify-start z-5 flex flex-col w-[60%] ">
         <h2 className="self-start text-4xl font-semibold ">

@@ -2,14 +2,18 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  images : {remotePatterns:[
+  images : {
+    unoptimized:true,
+    remotePatterns:[
     {
         protocol: 'https',
         hostname: 'ik.imagekit.io',
         port: '',
         pathname: '/auctvhqov/**',
       },
-  ]}
+  ]},
+  output:"export"
+
 };
 
 export default nextConfig;

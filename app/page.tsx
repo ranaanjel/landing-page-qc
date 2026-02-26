@@ -24,7 +24,7 @@ export default function Home() {
         <Video></Video>
         <HeroSection></HeroSection>
         <Header text={"We have served more than 100+ restaurant"}></Header>
-        <div className="md:px-24 px-5 md:py-10 py-2 flex flex-col md:flex-row gap-2 justify-between">
+        <div className="md:px-24 px-5 md:py-10 py-2 flex flex-col md:flex-row gap-2 justify-between items-center">
 
           <Testimonial star={5} name="Name" restaurantName="Restaurant" position="Owner" title="Outstanding Supply Support for Our Restaurant" feedback={feedback1} serving="jan 2025" photo="empty"></Testimonial>
           <Testimonial star={4} name="Name" restaurantName="Restaurant" position="Owner" title="Good Supplier with Room to get Better" feedback={feedback2} serving="jan 2025" photo="empty"></Testimonial>

@@ -6,7 +6,7 @@ import {HeadsetIcon} from "lucide-react"
 // md:px-24 px-5 md:py-10 py-2
 export const Footer = (() => {
 
-    return <div className="min-h-36 w-full bg-logo p-4 md:px-24 px-6 text-white mt-8 ">
+    return <div className="min-h-36 w-full bg-logo p-4 pb-6 md:px-24 px-6 text-white mt-8 ">
 
         <div className="flex justify-between">
             <div>

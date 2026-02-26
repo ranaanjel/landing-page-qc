@@ -9,7 +9,7 @@ function Tick() {
 
 export function DifferenceTable() {
 
-    return <div className="md:px-24 px-5 md:py-6 md:pt-0 py-2 flex md:flex-row flex-col justify-center  md:gap-10 gap-4">
+    return <div className="md:px-24 px-5 md:py-6 md:pt-0 py-2 flex md:flex-row flex-col justify-center items-center  md:gap-10 gap-4">
 
         <div className="bg-gray-700/20 w-68 p-6 md:h-76 h-auto rounded-sm ">
             <div className="text-3xl font-semibold text-gray-800/70 ">
