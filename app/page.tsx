@@ -10,6 +10,7 @@ import { Button } from "./ui/Button";
 
 import {PhoneIcon, MessageSquareCheckIcon} from "lucide-react"
 import { DifferenceTable } from "./ui/Table";
+import { RateList } from "./ui/RateList";
 
 export default function Home() {
 
@@ -39,11 +40,9 @@ export default function Home() {
         </div>
         <div className="flex justify-between md:items-center items-start  md:flex-row flex-col ">
         <Header idValue={"price"} text={"Weekly Fixed Rates"}></Header>
-        <div className="md:px-24 px-5 md:py-10 md:mt-0 -mt-5 md:text-3xl text-md font-light text-light">
-            {/* // fetching the data here */}
-          1 Mar - 7 Mar
+       
         </div>
-        </div>
+        <RateList></RateList>
 
         <Header idValue={"benefit"} text={"Benefits"}></Header>
         <DifferenceTable></DifferenceTable>        
