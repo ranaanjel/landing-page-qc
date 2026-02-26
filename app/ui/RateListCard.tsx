@@ -71,76 +71,76 @@ function ProductItemSkeleton({title, bgBody}:{title:string, bgBody:string}) {
   return (<div className="bg-white rounded-b-sm flex flex-col gap-2 px-3.5 py-2.5 items-center justify-between animate-pulse    ">
     <section className="flex overflow-hidden gap-2.5 items-start px-3.5 py-2.5 leading-none bg-opacity-10 justify-between w-full">
       <div
-        className=" bg-gray-600 aspect-square w-[25px] h-[25px]"
+        className=" bg-gray-600 aspect-square w-6.25 h-6.25"
       ></div>
       <div>
         <div className="flex gap-3 text-xs text-black">
-          <div className="bg-gray-600/50 w-25 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-25 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
         <div className="flex gap-5 justify-between mt-1 text-xs font-medium text-black">
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
       </div>
     </section>
      <section className="flex overflow-hidden gap-2.5 items-start px-3.5 py-2.5 leading-none bg-opacity-10 justify-between w-full">
       <div
-        className=" bg-gray-600 aspect-square w-[25px] h-[25px]"
+        className=" bg-gray-600 aspect-square w-6.25 h-6.25"
       ></div>
       <div>
         <div className="flex gap-3 text-xs text-black">
-          <div className="bg-gray-600/50 w-25 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-25 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
         <div className="flex gap-5 justify-between mt-1 text-xs font-medium text-black">
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
       </div>
     </section>
      <section className="flex overflow-hidden gap-2.5 items-start px-3.5 py-2.5 leading-none bg-opacity-10 justify-between w-full">
       <div
-        className=" bg-gray-600 aspect-square w-[25px] h-[25px]"
+        className=" bg-gray-600 aspect-square w-6.25 h-6.25"
       ></div>
       <div>
         <div className="flex gap-3 text-xs text-black">
-          <div className="bg-gray-600/50 w-25 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-25 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
         <div className="flex gap-5 justify-between mt-1 text-xs font-medium text-black">
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
       </div>
     </section>
      <section className="flex overflow-hidden gap-2.5 items-start px-3.5 py-2.5 leading-none bg-opacity-10 justify-between w-full">
       <div
-        className=" bg-gray-600 aspect-square w-[25px] h-[25px]"
+        className=" bg-gray-600 aspect-square w-6.25 h-6.25"
       ></div>
       <div>
         <div className="flex gap-3 text-xs text-black">
-          <div className="bg-gray-600/50 w-25 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-25 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
         <div className="flex gap-5 justify-between mt-1 text-xs font-medium text-black">
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
       </div>
     </section>
      <section className="flex overflow-hidden gap-2.5 items-start px-3.5 py-2.5 leading-none bg-opacity-10 justify-between w-full">
       <div
-        className=" bg-gray-600 aspect-square w-[25px] h-[25px]"
+        className=" bg-gray-600 aspect-square w-6.25 h-6.35"
       ></div>
       <div>
         <div className="flex gap-3 text-xs text-black">
-          <div className="bg-gray-600/50 w-25 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-25 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
         <div className="flex gap-5 justify-between mt-1 text-xs font-medium text-black">
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
-          <div className="bg-gray-600/50 w-4 h-[10px]"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
+          <div className="bg-gray-600/50 w-4 h-2.5"></div>
         </div>
       </div>
     </section>
